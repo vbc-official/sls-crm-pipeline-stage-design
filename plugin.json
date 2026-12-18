@@ -1,0 +1,17 @@
+{
+  "name": "sls-crm-pipeline-stage-design",
+  "displayName": "Thiết kế các giai đoạn phễu bán hàng (CRM Pipeline) và tiêu chí chuyển bước",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-crm-pipeline-stage-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế các giai đoạn phễu bán hàng (CRM Pipeline) và tiêu chí chuyển bước - Xây dựng cấu trúc các giai đoạn phễu bán hàng (Sales Pipeline Stages) | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-crm-pipeline-stage-design cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-crm-pipeline-stage-design"
+  ]
+}
